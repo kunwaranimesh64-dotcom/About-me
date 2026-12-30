@@ -23,7 +23,7 @@ For Introduction
 - IoT Sensor Monitoring Dashboard
 
 ## Technologies
-Python | C/C++ | ESP32 | Arduino
+Python | C/C++ | Javacript | CSS| HTML |ESP32 | Arduino
 MQTT | Blynk | PostgreSQL | Grafana
 
 ## Connect with me
